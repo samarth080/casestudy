@@ -1,0 +1,114 @@
+
+=======================================================
+  Training with lambda = 0.0001
+=======================================================
+  [lambda=0.0001] Epoch 01/25 | Loss: 129.4073 | Val Acc: 44.60% | Sparsity: 0.0%
+  [lambda=0.0001] Epoch 02/25 | Loss: 113.8735 | Val Acc: 50.10% | Sparsity: 0.0%
+  [lambda=0.0001] Epoch 03/25 | Loss: 96.9922 | Val Acc: 52.14% | Sparsity: 0.0%
+  [lambda=0.0001] Epoch 04/25 | Loss: 80.4210 | Val Acc: 52.44% | Sparsity: 0.0%
+  [lambda=0.0001] Epoch 05/25 | Loss: 65.6390 | Val Acc: 54.38% | Sparsity: 0.0%
+  [lambda=0.0001] Epoch 06/25 | Loss: 53.3388 | Val Acc: 54.50% | Sparsity: 0.0%
+  [lambda=0.0001] Epoch 07/25 | Loss: 43.5043 | Val Acc: 54.48% | Sparsity: 0.0%
+  [lambda=0.0001] Epoch 08/25 | Loss: 35.7963 | Val Acc: 56.24% | Sparsity: 0.0%
+  [lambda=0.0001] Epoch 09/25 | Loss: 29.7800 | Val Acc: 56.90% | Sparsity: 0.0%
+  [lambda=0.0001] Epoch 10/25 | Loss: 25.0585 | Val Acc: 56.76% | Sparsity: 0.0%
+  [lambda=0.0001] Epoch 11/25 | Loss: 21.3360 | Val Acc: 56.40% | Sparsity: 0.0%
+  [lambda=0.0001] Epoch 12/25 | Loss: 18.3645 | Val Acc: 56.50% | Sparsity: 0.0%
+  [lambda=0.0001] Epoch 13/25 | Loss: 15.9665 | Val Acc: 56.76% | Sparsity: 0.0%
+  [lambda=0.0001] Epoch 14/25 | Loss: 14.0196 | Val Acc: 56.24% | Sparsity: 0.0%
+  [lambda=0.0001] Epoch 15/25 | Loss: 12.4161 | Val Acc: 57.00% | Sparsity: 0.0%
+  [lambda=0.0001] Epoch 16/25 | Loss: 11.0831 | Val Acc: 57.22% | Sparsity: 0.0%
+  [lambda=0.0001] Epoch 17/25 | Loss: 9.9695 | Val Acc: 56.64% | Sparsity: 0.0%
+  [lambda=0.0001] Epoch 18/25 | Loss: 9.0307 | Val Acc: 56.70% | Sparsity: 0.0%
+  [lambda=0.0001] Epoch 19/25 | Loss: 8.2305 | Val Acc: 56.60% | Sparsity: 0.0%
+  [lambda=0.0001] Epoch 20/25 | Loss: 7.5458 | Val Acc: 56.74% | Sparsity: 0.0%
+  [lambda=0.0001] Epoch 21/25 | Loss: 6.9530 | Val Acc: 56.82% | Sparsity: 0.0%
+  [lambda=0.0001] Epoch 22/25 | Loss: 6.4376 | Val Acc: 55.70% | Sparsity: 0.0%
+  [lambda=0.0001] Epoch 23/25 | Loss: 5.9886 | Val Acc: 55.54% | Sparsity: 0.0%
+  [lambda=0.0001] Epoch 24/25 | Loss: 5.5910 | Val Acc: 56.30% | Sparsity: 0.0%
+  [lambda=0.0001] Epoch 25/25 | Loss: 5.2410 | Val Acc: 56.38% | Sparsity: 18.7%
+  -> Test Accuracy : 56.23%
+  -> Sparsity      : 18.65%
+
+=======================================================
+  Training with lambda = 0.001
+=======================================================
+  [lambda=0.001] Epoch 01/25 | Loss: 1278.7015 | Val Acc: 44.80% | Sparsity: 0.0%
+  [lambda=0.001] Epoch 02/25 | Loss: 1124.3572 | Val Acc: 50.02% | Sparsity: 0.0%
+  [lambda=0.001] Epoch 03/25 | Loss: 954.4094 | Val Acc: 52.50% | Sparsity: 0.0%
+  [lambda=0.001] Epoch 04/25 | Loss: 786.5323 | Val Acc: 52.50% | Sparsity: 0.0%
+  [lambda=0.001] Epoch 05/25 | Loss: 636.0001 | Val Acc: 53.88% | Sparsity: 0.0%
+  [lambda=0.001] Epoch 06/25 | Loss: 510.1691 | Val Acc: 55.32% | Sparsity: 0.0%
+  [lambda=0.001] Epoch 07/25 | Loss: 409.2890 | Val Acc: 54.78% | Sparsity: 0.0%
+  [lambda=0.001] Epoch 08/25 | Loss: 329.9751 | Val Acc: 55.80% | Sparsity: 0.0%
+  [lambda=0.001] Epoch 09/25 | Loss: 267.9335 | Val Acc: 55.94% | Sparsity: 0.0%
+  [lambda=0.001] Epoch 10/25 | Loss: 219.2430 | Val Acc: 55.94% | Sparsity: 0.0%
+  [lambda=0.001] Epoch 11/25 | Loss: 180.7658 | Val Acc: 55.98% | Sparsity: 0.0%
+  [lambda=0.001] Epoch 12/25 | Loss: 150.0850 | Val Acc: 56.94% | Sparsity: 0.0%
+  [lambda=0.001] Epoch 13/25 | Loss: 125.3996 | Val Acc: 55.70% | Sparsity: 0.0%
+  [lambda=0.001] Epoch 14/25 | Loss: 105.3682 | Val Acc: 56.00% | Sparsity: 0.0%
+  [lambda=0.001] Epoch 15/25 | Loss: 88.9795 | Val Acc: 56.22% | Sparsity: 0.0%
+  [lambda=0.001] Epoch 16/25 | Loss: 75.4791 | Val Acc: 56.26% | Sparsity: 0.0%
+  [lambda=0.001] Epoch 17/25 | Loss: 64.2887 | Val Acc: 56.26% | Sparsity: 0.0%
+  [lambda=0.001] Epoch 18/25 | Loss: 54.9620 | Val Acc: 56.42% | Sparsity: 0.0%
+  [lambda=0.001] Epoch 19/25 | Loss: 47.1509 | Val Acc: 55.56% | Sparsity: 0.0%
+  [lambda=0.001] Epoch 20/25 | Loss: 40.5841 | Val Acc: 55.76% | Sparsity: 0.0%
+  [lambda=0.001] Epoch 21/25 | Loss: 35.0445 | Val Acc: 55.28% | Sparsity: 0.0%
+  [lambda=0.001] Epoch 22/25 | Loss: 30.3572 | Val Acc: 55.66% | Sparsity: 0.0%
+  [lambda=0.001] Epoch 23/25 | Loss: 26.3816 | Val Acc: 56.30% | Sparsity: 0.0%
+  [lambda=0.001] Epoch 24/25 | Loss: 23.0016 | Val Acc: 56.14% | Sparsity: 0.0%
+  [lambda=0.001] Epoch 25/25 | Loss: 20.1236 | Val Acc: 56.14% | Sparsity: 85.9%
+  -> Test Accuracy : 56.09%
+  -> Sparsity      : 85.90%
+
+=======================================================
+  Training with lambda = 0.01
+=======================================================
+  [lambda=0.01] Epoch 01/25 | Loss: 12771.7736 | Val Acc: 45.48% | Sparsity: 0.0%
+  [lambda=0.01] Epoch 02/25 | Loss: 11229.9096 | Val Acc: 50.16% | Sparsity: 0.0%
+  [lambda=0.01] Epoch 03/25 | Loss: 9530.5890 | Val Acc: 52.66% | Sparsity: 0.0%
+  [lambda=0.01] Epoch 04/25 | Loss: 7851.5238 | Val Acc: 53.00% | Sparsity: 0.0%
+  [lambda=0.01] Epoch 05/25 | Loss: 6345.6671 | Val Acc: 53.60% | Sparsity: 0.0%
+  [lambda=0.01] Epoch 06/25 | Loss: 5086.7479 | Val Acc: 55.04% | Sparsity: 0.0%
+  [lambda=0.01] Epoch 07/25 | Loss: 4077.3786 | Val Acc: 54.44% | Sparsity: 0.0%
+  [lambda=0.01] Epoch 08/25 | Loss: 3283.7386 | Val Acc: 55.46% | Sparsity: 0.0%
+  [lambda=0.01] Epoch 09/25 | Loss: 2662.8716 | Val Acc: 55.02% | Sparsity: 0.0%
+  [lambda=0.01] Epoch 10/25 | Loss: 2175.6429 | Val Acc: 54.84% | Sparsity: 0.0%
+  [lambda=0.01] Epoch 11/25 | Loss: 1790.5382 | Val Acc: 54.66% | Sparsity: 0.0%
+  [lambda=0.01] Epoch 12/25 | Loss: 1483.4558 | Val Acc: 55.28% | Sparsity: 0.0%
+  [lambda=0.01] Epoch 13/25 | Loss: 1236.3510 | Val Acc: 54.32% | Sparsity: 0.0%
+  [lambda=0.01] Epoch 14/25 | Loss: 1035.7683 | Val Acc: 53.72% | Sparsity: 0.0%
+  [lambda=0.01] Epoch 15/25 | Loss: 871.6394 | Val Acc: 53.62% | Sparsity: 0.0%
+  [lambda=0.01] Epoch 16/25 | Loss: 736.3715 | Val Acc: 53.40% | Sparsity: 0.0%
+  [lambda=0.01] Epoch 17/25 | Loss: 624.1782 | Val Acc: 53.00% | Sparsity: 0.0%
+  [lambda=0.01] Epoch 18/25 | Loss: 530.6038 | Val Acc: 53.08% | Sparsity: 0.0%
+  [lambda=0.01] Epoch 19/25 | Loss: 452.1803 | Val Acc: 52.28% | Sparsity: 0.0%
+  [lambda=0.01] Epoch 20/25 | Loss: 386.1788 | Val Acc: 52.52% | Sparsity: 0.0%
+  [lambda=0.01] Epoch 21/25 | Loss: 330.4307 | Val Acc: 52.06% | Sparsity: 0.0%
+  [lambda=0.01] Epoch 22/25 | Loss: 283.1952 | Val Acc: 51.32% | Sparsity: 0.0%
+  [lambda=0.01] Epoch 23/25 | Loss: 243.0649 | Val Acc: 51.64% | Sparsity: 0.0%
+  [lambda=0.01] Epoch 24/25 | Loss: 208.8914 | Val Acc: 51.80% | Sparsity: 0.0%
+  [lambda=0.01] Epoch 25/25 | Loss: 179.7326 | Val Acc: 51.36% | Sparsity: 99.7%
+  -> Test Accuracy : 51.65%
+  -> Sparsity      : 99.71%
+
+=======================================================
+    Lambda |   Test Accuracy |     Sparsity
+-----------+-----------------+-------------
+    0.0001 |          56.23% |       18.65%
+     0.001 |          56.09% |       85.90%
+      0.01 |          51.65% |       99.71%
+=======================================================
+
+Training curves saved -> outputs/training_curves.png
+Sparsity progression saved -> outputs/sparsity_progression.png
+Gate comparison saved -> outputs/gate_comparison.png
+Best model: lambda = 0.0001 (Acc=56.23%, Sparsity=18.65%)
+
+Per-layer sparsity (best model):
+  fc1     ->  15.40% pruned
+  fc2     ->  37.99% pruned
+  fc3     ->  29.20% pruned
+Layer sparsity chart saved -> outputs/layer_sparsity.png
+
+All figures saved to outputs/
